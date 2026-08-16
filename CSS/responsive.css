@@ -1,0 +1,30 @@
+@media screen and (max-width:1300px) {
+    .sub{
+        grid-template-columns: repeat(2,max-content);
+    }
+    .sub6{
+        grid-template-columns: max-content;
+    }
+}
+@media screen and (max-width:1050px) {
+    nav{
+        display: none;
+    }
+    .nav-icon{
+        display: flex;
+    }
+    aside{
+        display: flex;
+    }
+}
+@media screen and (max-width:576px){
+    .row{
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+}
+@media screen and (min-width:1050px) {
+    aside{
+        display: none;
+    }
+}
